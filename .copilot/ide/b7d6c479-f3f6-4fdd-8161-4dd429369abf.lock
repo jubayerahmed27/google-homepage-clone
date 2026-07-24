@@ -1,0 +1,14 @@
+{
+  "socketPath": "/tmp/mcp-gBwUVA/mcp.sock",
+  "scheme": "unix",
+  "headers": {
+    "Authorization": "Nonce 71a2cad1-b724-46b2-a3e1-77f042e46078"
+  },
+  "pid": 1021,
+  "ideName": "Visual Studio Code",
+  "timestamp": 1784890544640,
+  "workspaceFolders": [
+    "/home/ahmedmdjubayer245/jubayer"
+  ],
+  "isTrusted": true
+}

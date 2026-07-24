@@ -49,3 +49,13 @@ CODE.DEB
 sudo apt update
 sudo apt install git
 git --version
+git config --global user.name "Md Jubayer ahmed"
+git config --global user.email "mdjubayer0623@gmail.com"
+git config --list
+cd project-folder-name
+git init
+git add .
+git commit -m "Create Quran website"
+git config --global user.email
+git --version
+code.deb
