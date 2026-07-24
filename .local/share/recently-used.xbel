@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xbel version="1.0"
+      xmlns:bookmark="http://www.freedesktop.org/standards/desktop-bookmarks"
+      xmlns:mime="http://www.freedesktop.org/standards/shared-mime-info"
+>
+  <bookmark href="file:///home/ahmedmdjubayer245/jubayer%20web%20" added="2026-07-09T14:07:01.214941Z" modified="2026-07-09T14:07:01.239566Z" visited="2026-07-09T14:07:01.214942Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="inode/directory"/>
+        <bookmark:applications>
+          <bookmark:application name="code" exec="&apos;gio open %u&apos;" modified="2026-07-09T14:07:01.214963Z" count="1"/>
+          <bookmark:application name="xdg-desktop-portal-gtk" exec="&apos;xdg-desktop-portal-gtk %u&apos;" modified="2026-07-09T14:07:01.239564Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/ahmedmdjubayer245/jubayer%20web%20/index.html" added="2026-07-09T15:15:04.356961Z" modified="2026-07-09T15:15:41.380408Z" visited="2026-07-09T15:15:04.356963Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/html"/>
+        <bookmark:applications>
+          <bookmark:application name="code" exec="&apos;gio open %u&apos;" modified="2026-07-09T15:15:41.360540Z" count="2"/>
+          <bookmark:application name="xdg-desktop-portal-gtk" exec="&apos;xdg-desktop-portal-gtk %u&apos;" modified="2026-07-09T15:15:41.380405Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/ahmedmdjubayer245/jubayer" added="2026-07-09T15:19:46.549246Z" modified="2026-07-09T15:40:13.377851Z" visited="2026-07-09T15:19:46.549248Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="inode/directory"/>
+        <bookmark:applications>
+          <bookmark:application name="code" exec="&apos;gio open %u&apos;" modified="2026-07-09T15:40:13.365845Z" count="2"/>
+          <bookmark:application name="xdg-desktop-portal-gtk" exec="&apos;xdg-desktop-portal-gtk %u&apos;" modified="2026-07-09T15:40:13.377849Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/ahmedmdjubayer245" added="2026-07-09T15:40:29.436444Z" modified="2026-07-09T15:40:29.453067Z" visited="2026-07-09T15:40:29.436446Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="inode/directory"/>
+        <bookmark:applications>
+          <bookmark:application name="code" exec="&apos;gio open %u&apos;" modified="2026-07-09T15:40:29.436449Z" count="1"/>
+          <bookmark:application name="xdg-desktop-portal-gtk" exec="&apos;xdg-desktop-portal-gtk %u&apos;" modified="2026-07-09T15:40:29.453066Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/ahmedmdjubayer245/code.deb" added="2026-07-09T15:49:06.542410Z" modified="2026-07-09T15:49:06.564554Z" visited="2026-07-09T15:49:06.542413Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/vnd.debian.binary-package"/>
+        <bookmark:applications>
+          <bookmark:application name="code" exec="&apos;gio open %u&apos;" modified="2026-07-09T15:49:06.542418Z" count="1"/>
+          <bookmark:application name="xdg-desktop-portal-gtk" exec="&apos;xdg-desktop-portal-gtk %u&apos;" modified="2026-07-09T15:49:06.564552Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/ahmedmdjubayer245/Downloads/firefox.xhtml" added="2026-07-15T15:37:21.201453Z" modified="2026-07-15T15:37:21.871343Z" visited="2026-07-15T15:37:21.201478Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/x-extension-xhtml"/>
+        <bookmark:applications>
+          <bookmark:application name="xdg-desktop-portal-gtk" exec="&apos;xdg-desktop-portal-gtk %u&apos;" modified="2026-07-15T15:37:21.201483Z" count="1"/>
+          <bookmark:application name="code" exec="&apos;gio open %u&apos;" modified="2026-07-15T15:37:21.451078Z" count="1"/>
+          <bookmark:application name="Firefox" exec="&apos;firefox %u&apos;" modified="2026-07-15T15:37:21.871340Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+</xbel>

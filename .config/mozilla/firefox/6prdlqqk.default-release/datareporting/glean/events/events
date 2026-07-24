@@ -1,0 +1,18 @@
+{"timestamp":2841465,"category":"session_restore","name":"backup_can_be_loaded_session_file","extra":{"loadfail_reason":"File doesn't exist.","path_key":"clean","can_load":"false","glean_timestamp":"1784358553829"}}
+{"timestamp":2841521,"category":"session_restore","name":"backup_can_be_loaded_session_file","extra":{"path_key":"recovery","loadfail_reason":"N/A","glean_timestamp":"1784358553885","can_load":"true"}}
+{"timestamp":2841522,"category":"session_restore","name":"backup_can_be_loaded_session_file","extra":{"can_load":"true","path_key":"recovery","loadfail_reason":"N/A","glean_timestamp":"1784358553886"}}
+{"timestamp":2841525,"category":"session_restore","name":"shutdown_success_session_startup","extra":{"shutdown_ok":"true","glean_timestamp":"1784358553888","shutdown_reason":"final-state-write-incomplete"}}
+{"timestamp":2842841,"category":"jsonfile","name":"load_logins","extra":{"glean_timestamp":"1784358555205","value":"error_notfounderror"}}
+{"timestamp":2843428,"category":"nimbus_events","name":"startup_database_consistency","extra":{"glean_timestamp":"1784358555792","primary":"database","total_db_count":"33","store_active_count":"32","total_store_count":"33","trigger":"startup","db_active_count":"32"}}
+{"timestamp":2843615,"category":"jsonfile","name":"load_autofillprofiles","extra":{"glean_timestamp":"1784358555979","value":"error_notfounderror"}}
+{"timestamp":2843843,"category":"doh","name":"state_rollback","extra":{"value":"null","glean_timestamp":"1784358556207"}}
+{"timestamp":2844261,"category":"containers","name":"container_profile_loaded","extra":{"containers":"4","glean_timestamp":"1784358556625"}}
+{"timestamp":2845224,"category":"nimbus_events","name":"is_ready","extra":{"glean_timestamp":"1784358557588"}}
+{"timestamp":2845276,"category":"upgrade_dialog","name":"trigger_reason","extra":{"value":"not-major","glean_timestamp":"1784358557639"}}
+{"timestamp":2845504,"category":"nimbus_events","name":"database_write","extra":{"glean_timestamp":"1784358557867","success":"true"}}
+{"timestamp":2846325,"category":"fxa_avatar_menu","name":"send_tab_exposed","extra":{"glean_timestamp":"1784358558689","device_count":"0","fxa_avatar":"false","fxa_status":"not_configured"}}
+{"timestamp":2848183,"category":"normandy","name":"expose_nimbus_experiment","extra":{"value":"new-tab-15442026070842619-to-release-152-wcw-v8","featureId":"newtabTrainhopAddon","glean_timestamp":"1784358560546","branchSlug":"rollout"}}
+{"timestamp":2848183,"category":"nimbus_events","name":"exposure","extra":{"feature_id":"newtabTrainhopAddon","experiment":"new-tab-15442026070842619-to-release-152-wcw-v8","branch":"rollout","glean_timestamp":"1784358560546"}}
+{"timestamp":2854179,"category":"normandy","name":"expose_nimbus_experiment","extra":{"glean_timestamp":"1784358566543","branchSlug":"wallpapers-callout","value":"hnt-wattle-world-cup-semi-finals-wallpaper-message","featureId":"fxms-message-18"}}
+{"timestamp":2854179,"category":"nimbus_events","name":"exposure","extra":{"branch":"wallpapers-callout","glean_timestamp":"1784358566543","experiment":"hnt-wattle-world-cup-semi-finals-wallpaper-message","feature_id":"fxms-message-18"}}
+{"timestamp":2854567,"category":"urlbar","name":"abandonment","extra":{"results":"tip_onboard","n_results":"1","n_words":"0","sap":"urlbar","n_chars":"0","search_engine_default_id":"google-b-d","search_mode":"","available_semantic_sources":"none","actions":"none","groups":"heuristic","glean_timestamp":"1784358566930","abandonment_type":"blur","interaction":"typed","window_mode":"classic"}}

@@ -1,0 +1,10 @@
+{
+  "files.autoSave": "afterDelay",
+  "editor.fontSize": 20,
+  "editor.formatOnSave": true,
+  "liveServer.settings.CustomBrowser": "chrome:PrivateMode",
+  "liveServer.settings.donotShowInfoMsg": true,
+  "security.workspace.trust.untrustedFiles": "open",
+  "editor.fontFamily": " Segoe UI, Consolas, 'Courier New', monospace",
+  "editor.fontLigatures": false,
+}

@@ -1,0 +1,12 @@
+2026-07-21 17:52:18.897 [info] Started local extension host with pid 676.
+2026-07-21 17:52:19.424 [error] Ignoring python.analysis.indexing.followSymlinkedFolders as python.analysis.indexing is true
+2026-07-21 17:52:20.289 [error] Ignoring python.analysis.indexing.followSymlinkedFolders as python.analysis.indexing is true
+2026-07-21 17:52:20.870 [info] [AccountPolicyGate] apply: state=inactive, reason=undefined, isRestricted=false
+2026-07-21 17:52:27.321 [info] [AccountPolicyGate] apply: state=inactive, reason=undefined, isRestricted=false
+2026-07-21 17:52:39.190 [error] [Extension Host] (node:676) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `exe --trace-deprecation ...` to show where the warning was created)
+2026-07-21 17:53:01.582 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-07-21 17:54:06.926 [info] [perf] Render performance baseline is 73ms
+2026-07-21 18:42:21.229 [warning] Attempted to report in-progress status for unknown chat session type 'copilot-cloud-agent'
+2026-07-21 18:42:21.230 [warning] Attempted to report in-progress status for unknown chat session type 'copilotcli'
+2026-07-21 18:42:21.230 [warning] Attempted to report in-progress status for unknown chat session type 'claude-code'

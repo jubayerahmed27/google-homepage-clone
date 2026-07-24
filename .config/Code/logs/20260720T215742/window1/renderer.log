@@ -1,0 +1,15 @@
+2026-07-20 21:57:45.536 [warning] Creation of workbench contribution 'workbench.contrib.chatSetup' took 30ms.
+2026-07-20 21:57:46.341 [info] Started local extension host with pid 1143.
+2026-07-20 21:57:46.696 [error] Ignoring python.analysis.indexing.followSymlinkedFolders as python.analysis.indexing is true
+2026-07-20 21:57:47.236 [error] Ignoring python.analysis.indexing.followSymlinkedFolders as python.analysis.indexing is true
+2026-07-20 21:57:48.722 [info] [AccountPolicyGate] apply: state=inactive, reason=undefined, isRestricted=false
+2026-07-20 21:57:53.724 [info] [AccountPolicyGate] apply: state=inactive, reason=undefined, isRestricted=false
+2026-07-20 21:57:54.227 [error] [Extension Host] (node:1143) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `exe --trace-deprecation ...` to show where the warning was created)
+2026-07-20 21:57:54.264 [info] Extension host (LocalProcess pid: 1143) is unresponsive.
+2026-07-20 21:57:54.514 [info] Extension host (LocalProcess pid: 1143) is responsive.
+2026-07-20 21:58:01.312 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-07-20 21:58:04.240 [info] [perf] Render performance baseline is 56ms
+2026-07-20 21:59:06.156 [warning] Attempted to report in-progress status for unknown chat session type 'copilot-cloud-agent'
+2026-07-20 21:59:06.157 [warning] Attempted to report in-progress status for unknown chat session type 'copilotcli'
+2026-07-20 21:59:06.158 [warning] Attempted to report in-progress status for unknown chat session type 'claude-code'

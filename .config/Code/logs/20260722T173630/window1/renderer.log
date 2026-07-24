@@ -1,0 +1,34 @@
+2026-07-22 17:36:46.150 [warning] Creation of workbench contribution 'workbench.contrib.preferencesActions' took 37ms.
+2026-07-22 17:36:46.338 [warning] Creation of workbench contribution 'workbench.contrib.notebook' took 26ms.
+2026-07-22 17:36:46.358 [warning] Creation of workbench contribution 'workbench.contrib.remoteStatusIndicator' took 21ms.
+2026-07-22 17:36:46.447 [warning] Creation of workbench contribution 'workbench.contrib.agentSessionsWelcomeEditorResolver' took 48ms.
+2026-07-22 17:36:46.497 [warning] Creation of workbench contribution 'workbench.contrib.listContext' took 43ms.
+2026-07-22 17:36:46.511 [warning] Creation of workbench contribution 'workbench.contrib.localTerminalBackend' took 29ms.
+2026-07-22 17:36:46.590 [warning] Creation of workbench contribution 'workbench.contrib.textMateTokenizationInstantiator' took 44ms.
+2026-07-22 17:36:46.646 [warning] Creation of workbench contribution 'workbench.contrib.exploreAgentDefaultModel' took 39ms.
+2026-07-22 17:36:46.713 [warning] Creation of workbench contribution 'workbench.contrib.chatSetup' took 22ms.
+2026-07-22 17:36:52.055 [info] Started local extension host with pid 901.
+2026-07-22 17:36:56.444 [error] Ignoring python.analysis.indexing.followSymlinkedFolders as python.analysis.indexing is true
+2026-07-22 17:36:58.359 [error] Ignoring python.analysis.indexing.followSymlinkedFolders as python.analysis.indexing is true
+2026-07-22 17:37:03.794 [info] [AccountPolicyGate] apply: state=inactive, reason=undefined, isRestricted=false
+2026-07-22 17:37:09.980 [info] Extension host (LocalProcess pid: 901) is unresponsive.
+2026-07-22 17:37:13.757 [info] Extension host (LocalProcess pid: 901) is responsive.
+2026-07-22 17:37:14.102 [info] [AccountPolicyGate] apply: state=inactive, reason=undefined, isRestricted=false
+2026-07-22 17:37:22.383 [info] Extension host (LocalProcess pid: 901) is unresponsive.
+2026-07-22 17:37:22.689 [info] Extension host (LocalProcess pid: 901) is responsive.
+2026-07-22 17:37:27.445 [info] Extension host (LocalProcess pid: 901) is unresponsive.
+2026-07-22 17:37:38.703 [error] [Extension Host] (node:901) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `exe --trace-deprecation ...` to show where the warning was created)
+2026-07-22 17:37:39.039 [info] Extension host (LocalProcess pid: 901) is responsive.
+2026-07-22 17:37:54.810 [warning] Creation of workbench contribution 'terminal.chatAgentTools' took 302ms.
+2026-07-22 17:37:54.914 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-07-22 17:38:20.644 [info] [perf] Render performance baseline is 193ms
+2026-07-22 18:38:13.039 [warning] [LM] Failed to request chat control data Failed to fetch
+2026-07-22 18:38:40.675 [error] Error: Fetch timeout: 20000ms
+    at j3o (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:5140:51923)
+    at async GSt.logAndRequest (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:972:11052)
+    at async CQe.doFetchAlerts (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:5586:3195)
+    at async CQe.fetchAlerts (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:5586:3103)
+2026-07-22 19:19:13.435 [warning] Attempted to report in-progress status for unknown chat session type 'copilot-cloud-agent'
+2026-07-22 19:19:13.436 [warning] Attempted to report in-progress status for unknown chat session type 'copilotcli'
+2026-07-22 19:19:13.436 [warning] Attempted to report in-progress status for unknown chat session type 'claude-code'

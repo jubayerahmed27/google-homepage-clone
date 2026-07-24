@@ -1,0 +1,107 @@
+{
+    "telemetry.sqmId": "",
+    "telemetry.machineId": "974d878689cb6a9a7b32a3dde1c6768b32f7f9cdf161e6ada242064027b02259",
+    "telemetry.devDeviceId": "d2aa1b9b-4256-45f3-b782-7dc15a32a1a7",
+    "backupWorkspaces": {
+        "workspaces": [],
+        "folders": [
+            {
+                "folderUri": "file:///home/ahmedmdjubayer245/jubayer"
+            }
+        ],
+        "emptyWindows": []
+    },
+    "windowControlHeight": 35,
+    "profileAssociations": {
+        "workspaces": {
+            "file:///home/ahmedmdjubayer245/jubayer%20web%20": "__default__profile__",
+            "file:///home/ahmedmdjubayer245/jubayer": "__default__profile__",
+            "file:///home/ahmedmdjubayer245": "__default__profile__"
+        },
+        "emptyWindows": {}
+    },
+    "theme": "vs-dark",
+    "themeBackground": "#121314",
+    "windowSplash": {
+        "zoomLevel": 0,
+        "baseTheme": "vs-dark",
+        "colorInfo": {
+            "foreground": "#bfbfbf",
+            "background": "#121314",
+            "editorBackground": "#121314",
+            "titleBarBackground": "#191a1b",
+            "titleBarBorder": "#2a2b2c",
+            "activityBarBackground": "#191a1b",
+            "activityBarBorder": "#2a2b2c",
+            "sideBarBackground": "#191a1b",
+            "sideBarBorder": "#2a2b2c",
+            "statusBarBackground": "#191a1b",
+            "statusBarBorder": "#2a2b2c",
+            "statusBarNoFolderBackground": "#191a1b"
+        },
+        "layoutInfo": {
+            "sideBarSide": "left",
+            "editorPartMinWidth": 220,
+            "titleBarHeight": 35,
+            "activityBarWidth": 48,
+            "sideBarWidth": 0,
+            "auxiliaryBarWidth": 0,
+            "statusBarHeight": 22,
+            "windowBorder": false
+        }
+    },
+    "windowsState": {
+        "lastActiveWindow": {
+            "folder": "file:///home/ahmedmdjubayer245/jubayer",
+            "backupPath": "/home/ahmedmdjubayer245/.config/Code/Backups/6226702893ffdeae270d371c89a7468c",
+            "uiState": {
+                "mode": 0,
+                "x": 16,
+                "y": 10,
+                "width": 683,
+                "height": 768
+            }
+        },
+        "openedWindows": []
+    },
+    "windowSplashWorkspaceOverride": {
+        "layoutInfo": {
+            "sideBarWidth": 192,
+            "auxiliaryBarWidth": 300,
+            "workspaces": {
+                "e0768dda01cc5abe76748ccf3477c9dc": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                },
+                "0214753bc449747710a880eec9de10d1": {
+                    "sideBarVisible": false,
+                    "auxiliaryBarVisible": false
+                },
+                "eb6720ddcc2bf7d5fe0d89ad283d2a22": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                },
+                "86ebfb0d4835ce277912d228de6472ff": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                }
+            }
+        }
+    },
+    "userDataProfiles": [
+        {
+            "location": "builtin/agents",
+            "name": "Agents",
+            "useDefaultFlags": {
+                "settings": true,
+                "keybindings": true,
+                "prompts": true,
+                "mcp": true,
+                "languageModels": true,
+                "snippets": true,
+                "tasks": true,
+                "extensions": true
+            }
+        }
+    ]
+}

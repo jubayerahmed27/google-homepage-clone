@@ -1,0 +1,27 @@
+2026-07-20 20:58:02.238 [info] [GitExtensionServiceImpl] Initializing Git extension service.
+2026-07-20 20:58:02.238 [info] [GitExtensionServiceImpl] Successfully activated the vscode.git extension.
+2026-07-20 20:58:02.238 [info] [GitExtensionServiceImpl] Enablement state of the vscode.git extension: false.
+2026-07-20 20:58:03.764 [info] Using the Electron fetcher.
+2026-07-20 20:58:06.870 [info] ConversationFeature: Waiting for copilot token or BYOK model to activate conversation feature
+2026-07-20 20:58:06.871 [warning] [LanguageModelAccess] LanguageModel/Embeddings are not available without a Copilot token source
+2026-07-20 20:58:06.871 [info] [CopilotCLIModels] Skipping model fetch since there is no Copilot token source
+2026-07-20 20:58:06.872 [info] BYOK: registered 9 provider(s): ollama, anthropic, gemini, xai, openai, openrouter, azure, customoai, customendpoint
+2026-07-20 20:58:06.872 [info] BYOK: fetching known models list
+2026-07-20 20:58:06.873 [info] activationBlocker from 'languageModelAccess' took for 76ms
+2026-07-20 20:58:07.668 [info] [CopilotCLI] OpenTelemetry enabled: exporter=file, source=github.copilot
+2026-07-20 20:58:07.842 [info] [CopilotCLIChatSessionContentProvider] listSessions took 175.93985399999838ms
+2026-07-20 20:58:07.889 [info] BYOK: Copilot Chat known models list fetched successfully.
+2026-07-20 20:58:07.901 [info] [CopilotCLIChatSessionContentProvider] listSessions took 38.788650000000416ms
+2026-07-20 20:58:07.910 [warning] [LanguageModelAccess] LanguageModel/Embeddings are not available without a Copilot token source
+2026-07-20 20:58:07.918 [info] [CopilotCLI] MCP server started. Lock file: /home/ahmedmdjubayer245/.copilot/ide/f5865721-28b1-467f-bf70-638090a34c86.lock
+2026-07-20 20:58:07.918 [info] [CopilotCLI] Server URI: unix:/tmp/mcp-MZZxJO/mcp.sock#%2Fmcp
+2026-07-20 20:58:07.933 [warning] GitHub login failed
+2026-07-20 20:58:07.939 [info] [context keys] Setting context key: github.copilot.interactiveSession.gitHubLoginFailed
+2026-07-20 20:58:08.143 [info] ConversationFeature: BYOK models available
+2026-07-20 20:58:08.143 [info] ConversationFeature: Activating contributions
+2026-07-20 20:58:08.143 [info] GitHub.vscode-pull-request-github extension is not yet activated.
+2026-07-20 20:58:08.165 [warning] Unable to fetch remote agents because user is not signed in.
+2026-07-20 20:58:08.165 [info] activationBlocker from 'conversationFeature' took for 1385ms
+2026-07-20 20:58:08.231 [warning] [LanguageModelAccess] LanguageModel/Embeddings are not available without a Copilot token source
+2026-07-20 20:58:08.234 [warning] [LanguageModelAccess] LanguageModel/Embeddings are not available without a Copilot token source
+2026-07-20 20:58:08.251 [warning] GitHub login failed

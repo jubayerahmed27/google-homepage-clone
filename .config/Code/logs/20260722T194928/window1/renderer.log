@@ -1,0 +1,18 @@
+2026-07-22 19:49:33.837 [info] Started local extension host with pid 688.
+2026-07-22 19:49:37.032 [info] [AccountPolicyGate] apply: state=inactive, reason=undefined, isRestricted=false
+2026-07-22 19:49:43.820 [info] Extension host (LocalProcess pid: 688) is unresponsive.
+2026-07-22 19:49:44.167 [info] [AccountPolicyGate] apply: state=inactive, reason=undefined, isRestricted=false
+2026-07-22 19:49:44.534 [info] Extension host (LocalProcess pid: 688) is responsive.
+2026-07-22 19:49:51.870 [info] Extension host (LocalProcess pid: 688) is unresponsive.
+2026-07-22 19:49:52.665 [error] [Extension Host] (node:688) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `exe --trace-deprecation ...` to show where the warning was created)
+2026-07-22 19:49:53.407 [info] Extension host (LocalProcess pid: 688) is responsive.
+2026-07-22 19:49:57.905 [info] Extension host (LocalProcess pid: 688) is unresponsive.
+2026-07-22 19:49:58.662 [info] Extension host (LocalProcess pid: 688) is responsive.
+2026-07-22 19:50:00.479 [warning] Creation of workbench contribution 'workbench.contrib.workspaceWatcher' took 126ms.
+2026-07-22 19:50:03.516 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-07-22 19:50:07.996 [info] [perf] Render performance baseline is 96ms
+2026-07-22 20:21:11.895 [error] Failed to capture browser view screenshot Failed to capture screenshot after 5 attempts
+2026-07-22 20:37:51.188 [warning] Attempted to report in-progress status for unknown chat session type 'copilot-cloud-agent'
+2026-07-22 20:37:51.189 [warning] Attempted to report in-progress status for unknown chat session type 'copilotcli'
+2026-07-22 20:37:51.190 [warning] Attempted to report in-progress status for unknown chat session type 'claude-code'

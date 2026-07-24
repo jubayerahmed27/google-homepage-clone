@@ -1,0 +1,48 @@
+2026-07-22 17:36:44.552 [warning] Creation of workbench contribution 'workbench.contrib.textFileSaveErrorHandler' took 46ms.
+2026-07-22 17:36:44.947 [warning] Creation of workbench contribution 'workbench.contrib.dirtyFilesIndicator' took 28ms.
+2026-07-22 17:36:44.949 [warning] Creation of workbench contribution 'workbench.contrib.mergeEditorResolver' took 25ms.
+2026-07-22 17:36:44.967 [warning] Creation of workbench contribution 'workbench.contrib.remoteStatusIndicator' took 109ms.
+2026-07-22 17:36:45.070 [warning] Creation of workbench contribution 'workbench.contrib.agentSessionsWelcomeEditorResolver' took 33ms.
+2026-07-22 17:36:45.105 [warning] Creation of workbench contribution 'workbench.contrib.textMateTokenizationInstantiator' took 21ms.
+2026-07-22 17:36:45.140 [warning] Creation of workbench contribution 'workbench.contrib.notebookChatContribution' took 41ms.
+2026-07-22 17:36:45.204 [warning] Creation of workbench contribution 'workbench.contrib.exploreAgentDefaultModel' took 43ms.
+2026-07-22 17:36:45.280 [warning] Creation of workbench contribution 'workbench.contrib.chatSetup' took 31ms.
+2026-07-22 17:36:45.323 [warning] Creation of workbench contribution 'workbench.contrib.chatStatusBarEntry' took 62ms.
+2026-07-22 17:36:45.613 [warning] Creation of workbench contribution 'mcpContextKeys' took 158ms.
+2026-07-22 17:36:45.631 [warning] Creation of workbench contribution 'mcpActionRendering' took 93ms.
+2026-07-22 17:36:45.825 [warning] Creation of workbench contribution 'workbench.contrib.interactiveDocument' took 77ms.
+2026-07-22 17:36:46.030 [warning] Creation of workbench contribution 'workbench.contrib.userDataProfiles' took 61ms.
+2026-07-22 17:36:46.105 [warning] Creation of workbench contribution 'workbench.contrib.localHistoryTimeline' took 38ms.
+2026-07-22 17:36:46.112 [warning] Creation of workbench contribution 'workbench.contrib.accessibilityStatus' took 44ms.
+2026-07-22 17:36:46.168 [warning] Creation of workbench contribution 'workbench.contrib.configurationDefaultOverridesContribution' took 156ms.
+2026-07-22 17:36:49.028 [info] Started local extension host with pid 874.
+2026-07-22 17:36:50.835 [error] Ignoring python.analysis.indexing.followSymlinkedFolders as python.analysis.indexing is true
+2026-07-22 17:36:53.088 [error] Ignoring python.analysis.indexing.followSymlinkedFolders as python.analysis.indexing is true
+2026-07-22 17:36:54.544 [info] [AccountPolicyGate] apply: state=inactive, reason=undefined, isRestricted=false
+2026-07-22 17:36:59.641 [info] [AccountPolicyGate] apply: state=inactive, reason=undefined, isRestricted=false
+2026-07-22 17:37:02.081 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-07-22 17:37:07.776 [info] Auto updating outdated extensions. ms-python.vscode-pylance
+2026-07-22 17:37:07.815 [info] Auto updating outdated extensions. ms-python.vscode-pylance
+2026-07-22 17:37:10.150 [info] Extension host (LocalProcess pid: 874) is unresponsive.
+2026-07-22 17:37:13.317 [warning] Creation of workbench contribution 'workbench.contrib.dynamicWindowConfiguration' took 316ms.
+2026-07-22 17:37:13.725 [warning] Creation of workbench contribution 'chat.builtinTools' took 163ms.
+2026-07-22 17:37:15.702 [info] [perf] Render performance baseline is 224ms
+2026-07-22 17:37:22.262 [error] [Extension Host] (node:874) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `exe --trace-deprecation ...` to show where the warning was created)
+2026-07-22 17:37:24.675 [info] Extension host (LocalProcess pid: 874) is responsive.
+2026-07-22 17:37:31.933 [info] Extension host (LocalProcess pid: 874) is unresponsive.
+2026-07-22 17:37:39.339 [info] UNRESPONSIVE extension host: starting to profile NOW
+2026-07-22 17:37:40.404 [info] Extension host (LocalProcess pid: 874) is responsive.
+2026-07-22 17:37:40.458 [info] UNRESPONSIVE extension host: received responsive event and cancelling profiling session
+2026-07-22 17:37:41.998 [warning] UNRESPONSIVE extension host: 'github.copilot-chat' took 65.75253550393275% of 764.821ms, saved PROFILE here: 'file:///tmp/exthost-acb860.cpuprofile'
+2026-07-22 17:37:43.111 [error] Sign in to GitHub to use the Cloud Agent.: Error: Sign in to GitHub to use the Cloud Agent.
+    at zot._authHeaders (/usr/share/code/resources/app/extensions/copilot/dist/extension.js:3300:24081)
+    at zot._request (/usr/share/code/resources/app/extensions/copilot/dist/extension.js:3300:24237)
+    at zot.listTasks (/usr/share/code/resources/app/extensions/copilot/dist/extension.js:3300:25334)
+    at $ot.fetchSessionList (/usr/share/code/resources/app/extensions/copilot/dist/extension.js:3300:19966)
+    at /usr/share/code/resources/app/extensions/copilot/dist/extension.js:3303:18865
+2026-07-22 17:37:43.200 [error] [ChatSessionsService] Failed to resolve sessions for provider copilot-cloud-agent Sign in to GitHub to use the Cloud Agent.
+2026-07-22 17:37:43.209 [error] [ChatSessionsService] Failed to resolve sessions for provider copilot-cloud-agent Sign in to GitHub to use the Cloud Agent.
+2026-07-22 17:41:14.345 [warning] Attempted to report in-progress status for unknown chat session type 'copilot-cloud-agent'
+2026-07-22 17:41:14.346 [warning] Attempted to report in-progress status for unknown chat session type 'copilotcli'
+2026-07-22 17:41:14.347 [warning] Attempted to report in-progress status for unknown chat session type 'claude-code'

@@ -1,0 +1,4 @@
+2026-07-20 21:03:17.027 [error] #23: https://main.vscode-cdn.net/extensions/marketplace.json - error GET net::ERR_ADDRESS_UNREACHABLE
+2026-07-20 21:23:39.716 [error] #98: https://mobile.events.data.microsoft.com/OneCollector/1.0?cors=true&content-type=application/x-json-stream - error POST net::ERR_CONNECTION_RESET
+2026-07-20 21:23:39.718 [error] #99: https://mobile.events.data.microsoft.com/OneCollector/1.0?cors=true&content-type=application/x-json-stream - error POST net::ERR_CONNECTION_RESET
+2026-07-20 21:23:39.762 [error] #100: https://main.vscode-cdn.net/extensions/marketplace.json - error GET net::ERR_SOCKET_NOT_CONNECTED

@@ -1,0 +1,7 @@
+2026-07-22 17:37:09.400 [info] Getting Manifest... ms-python.vscode-pylance
+2026-07-22 17:37:12.402 [info] Installing extension: ms-python.vscode-pylance {"productVersion":{"version":"1.129.1","date":"2026-07-17T15:46:01.075Z"},"pinned":false,"operation":3,"isApplicationScoped":false,"profileLocation":{"$mid":1,"external":"vscode-userdata:/home/ahmedmdjubayer245/.vscode/extensions/extensions.json","path":"/home/ahmedmdjubayer245/.vscode/extensions/extensions.json","scheme":"vscode-userdata"},"isBuiltin":false}
+2026-07-22 17:37:37.813 [info] Extension signature verification result for ms-python.vscode-pylance: Success. Internal Code: 0. Executed: true. Duration: 13652ms.
+2026-07-22 17:38:15.676 [info] Extracted extension to file:///home/ahmedmdjubayer245/.vscode/extensions/ms-python.vscode-pylance-2026.3.1: ms-python.vscode-pylance
+2026-07-22 17:38:16.341 [info] Renamed to /home/ahmedmdjubayer245/.vscode/extensions/ms-python.vscode-pylance-2026.3.1
+2026-07-22 17:38:16.379 [info] Marked extension as removed ms-python.vscode-pylance-2026.2.1
+2026-07-22 17:38:16.412 [info] Extension installed successfully: ms-python.vscode-pylance vscode-userdata:/home/ahmedmdjubayer245/.vscode/extensions/extensions.json

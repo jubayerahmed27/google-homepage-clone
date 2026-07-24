@@ -1,0 +1,12 @@
+2026-07-19 16:55:53.585 [info] StorageMainService: creating application shared storage
+2026-07-19 16:55:54.262 [info] [shared storage] Creating shared storage database at '/home/ahmedmdjubayer245/.vscode-shared/sharedStorage/state.vscdb' (wasCreated: false)
+2026-07-19 16:55:54.263 [info] [shared storage] Initializing fallback application storage (path: /home/ahmedmdjubayer245/.config/Code/User/globalStorage/state.vscdb)
+2026-07-19 16:55:54.399 [info] [shared storage] Fallback application storage initialized with 148 items
+2026-07-19 16:55:54.443 [info] update#setState idle
+2026-07-19 16:56:24.447 [info] update#setState checking for updates
+2026-07-19 16:56:24.525 [info] update#setState available for download
+2026-07-19 17:00:29.480 [error] [UtilityProcessWorker]: terminated unexpectedly with code 15, signal: unknown
+2026-07-19 17:00:29.552 [info] Extension host with pid 1103 exited with code: 15, signal: unknown.
+2026-07-19 17:00:29.553 [error] [UtilityProcess id: 1, type: extensionHost, pid: 1103]: crashed with code 15 and reason 'killed'
+2026-07-19 17:00:29.605 [error] [UtilityProcess type: shared-process, pid: 1112]: crashed with code 15 and reason 'killed'
+2026-07-19 17:00:29.643 [info] [network process] gone - pid: 1023, exitCode: 15, crashed: true, crashedPreIPC: false

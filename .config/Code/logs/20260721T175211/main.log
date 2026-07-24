@@ -1,0 +1,8 @@
+2026-07-21 17:52:12.070 [info] StorageMainService: creating application shared storage
+2026-07-21 17:52:12.806 [info] [shared storage] Creating shared storage database at '/home/ahmedmdjubayer245/.vscode-shared/sharedStorage/state.vscdb' (wasCreated: false)
+2026-07-21 17:52:12.807 [info] [shared storage] Initializing fallback application storage (path: /home/ahmedmdjubayer245/.config/Code/User/globalStorage/state.vscdb)
+2026-07-21 17:52:13.706 [info] [shared storage] Fallback application storage initialized with 148 items
+2026-07-21 17:52:13.709 [info] update#setState idle
+2026-07-21 17:52:43.713 [info] update#setState checking for updates
+2026-07-21 17:52:44.346 [info] update#setState available for download
+2026-07-21 18:42:21.269 [info] Extension host with pid 676 exited with code: 0, signal: unknown.

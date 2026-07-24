@@ -1,0 +1,41 @@
+2026-07-19 17:48:49.017 [info] Started local extension host with pid 661.
+2026-07-19 17:48:49.666 [error] Ignoring python.analysis.indexing.followSymlinkedFolders as python.analysis.indexing is true
+2026-07-19 17:48:51.362 [error] Ignoring python.analysis.indexing.followSymlinkedFolders as python.analysis.indexing is true
+2026-07-19 17:48:53.260 [info] [AccountPolicyGate] apply: state=inactive, reason=undefined, isRestricted=false
+2026-07-19 17:48:59.971 [info] [AccountPolicyGate] apply: state=inactive, reason=undefined, isRestricted=false
+2026-07-19 17:49:00.568 [error] Error while getting the latest version for the extension esbenp.prettier-vscode from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2026-07-19 17:49:03.598 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-07-19 17:49:04.302 [info] Extension host (LocalProcess pid: 661) is unresponsive.
+2026-07-19 17:49:04.691 [warning] Creation of workbench contribution 'workbench.contrib.dynamicWindowConfiguration' took 116ms.
+2026-07-19 17:49:05.180 [error] [Extension Host] (node:661) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `exe --trace-deprecation ...` to show where the warning was created)
+2026-07-19 17:49:05.669 [error] Error: Aborted onWillSaveTextDocument-event after 1750ms
+    at vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:1081:43475
+2026-07-19 17:49:06.125 [info] Extension host (LocalProcess pid: 661) is responsive.
+2026-07-19 17:49:06.748 [info] [perf] Render performance baseline is 52ms
+2026-07-19 17:49:17.080 [error] Error while getting the latest version for the extension esbenp.prettier-vscode from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2026-07-19 17:52:25.647 [error] Cannot read properties of undefined (reading 'find'): TypeError: Cannot read properties of undefined (reading 'find')
+    at Jn.provideCompletionItemsInternal (/usr/share/code/resources/app/extensions/emmet/dist/node/emmetNodeMain.js:25:8285)
+    at Jn.provideCompletionItems (/usr/share/code/resources/app/extensions/emmet/dist/node/emmetNodeMain.js:25:6806)
+    at i.provideCompletionItems (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:562:152897)
+    at file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:562:181399
+    at i._withAdapter (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:562:170321)
+    at i.$provideCompletionItems (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:562:181376)
+    at i._doInvokeHandler (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:435:158081)
+    at i._invokeHandler (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:435:157829)
+    at i._receiveRequest (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:435:156560)
+    at i._receiveOneMessage (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:435:155449)
+    at Dp.value (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:435:153524)
+    at T._deliver (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:431:3244)
+    at T.fire (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:431:3562)
+    at fs.fire (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:433:8505)
+    at Dp.value (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:852:10003)
+    at T._deliver (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:431:3244)
+    at T.fire (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:431:3562)
+    at fs.fire (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:433:8505)
+    at MessagePortMain.<anonymous> (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:852:8171)
+    at MessagePortMain.emit (node:events:509:28)
+    at Object.emit (node:electron/js2c/utility_init:2:2934)
+2026-07-19 18:34:25.803 [warning] Attempted to report in-progress status for unknown chat session type 'copilot-cloud-agent'
+2026-07-19 18:34:25.805 [warning] Attempted to report in-progress status for unknown chat session type 'copilotcli'
+2026-07-19 18:34:25.805 [warning] Attempted to report in-progress status for unknown chat session type 'claude-code'
