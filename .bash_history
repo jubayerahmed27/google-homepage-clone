@@ -59,3 +59,6 @@ git commit -m "Create Quran website"
 git config --global user.email
 git --version
 code.deb
+git init
+git add .
+git commit -m "First commit"
